@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta a charset="ulf-8"
+    <meta name="viewport" content="Widtha-device-width">
+    <title>replit</title>
+    linnk href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <table border="5" bgcolor="red"
+    <tr>
+         <th bgcolor="yellow" border="10">Film</th>
+        <th>Male actor</th>
+        <th> femail actor</th>
+    </tr>
+    <tr>
+        <td>yeh jawani hai dewani</td>
+        <td> Ranbir Kapur</td>
+        <td>Deepika pdukone</td>
+    </tr>
+    <tr>
+        <td>bajirav mastani</td>
+        <td> ranvir sing</td>
+        <td> Deepika pdukone and prinkaya copda</td>
+    </tr>
+    <tr>
+        <td>padmavat</td>
+        <td>> Ranvir kapur and shidi chopra</td>
+        <td> Deepika pdukone</td>
+    </tr>
+    <tr>
+        <td>Chenai express</td>
+        <td>SRK</td>
+        <td> Depika pdukone</td>
+    </tr>
+</body>
+</html>
